@@ -60,18 +60,3 @@
 
 <br/>
 
-### 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=mitziyo&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0d1b2a&height=100&section=footer" width="100%" alt="Profile footer" />
-
-</div>
