@@ -27,11 +27,17 @@
 
 ### 💫 About Me
 
-- 💻 Experienced full-stack developer, building end-to-end web applications from database to UI
-- 🚀 Currently building **Navano** — a multi-vendor gift marketplace startup
-- 🧠 Exploring AI/ML and integrating intelligent features into real products
-- 🔐 Deeply interested in cybersecurity — currently deepening my knowledge of secure system design
-- 🤝 Open to collaborating on full-stack, AI, and security-focused projects
+💻 Full-Stack, DevOps & AI Engineer with 4+ years of experience building scalable web applications, APIs, and production-ready systems.
+
+🚀 Founder of Navano AI, developing a multi-vendor marketplace that connects customers with local florists, bakeries, and chocolate stores.
+
+🤖 Building applied AI solutions in computer vision, intelligent monitoring, health assistance, and business automation.
+
+🛡️ Developing security-focused applications with authentication, RBAC, secure sessions, input validation, rate limiting, and automated testing.
+
+⚙️ Experienced in deploying and maintaining applications using Linux, Docker, Nginx, PM2, CI/CD, and cloud infrastructure.
+
+🤝 Open to full-stack, AI, DevOps, and application security opportunities and collaborations.
 
 <br/>
 
