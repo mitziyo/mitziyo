@@ -27,17 +27,17 @@
 
 ### 💫 About Me
 
-💻 Full-Stack, DevOps & AI Engineer with 4+ years of experience building scalable web applications, APIs, and production-ready systems.
+- 💻 Full-Stack, DevOps & AI Engineer with 4+ years of experience building scalable web applications, APIs, and production-ready systems.
 
-🚀 Founder of Navano AI, developing a multi-vendor marketplace that connects customers with local florists, bakeries, and chocolate stores.
+- 🚀 Founder of Navano AI, developing a multi-vendor marketplace that connects customers with local florists, bakeries, and chocolate stores.
 
-🤖 Building applied AI solutions in computer vision, intelligent monitoring, health assistance, and business automation.
+- 🤖 Building applied AI solutions in computer vision, intelligent monitoring, health assistance, and business automation.
 
-🛡️ Developing security-focused applications with authentication, RBAC, secure sessions, input validation, rate limiting, and automated testing.
+- 🛡️ Developing security-focused applications with authentication, RBAC, secure sessions, input validation, rate limiting, and automated testing.
 
-⚙️ Experienced in deploying and maintaining applications using Linux, Docker, Nginx, PM2, CI/CD, and cloud infrastructure.
+- ⚙️ Experienced in deploying and maintaining applications using Linux, Docker, Nginx, PM2, CI/CD, and cloud infrastructure.
 
-🤝 Open to full-stack, AI, DevOps, and application security opportunities and collaborations.
+- 🤝 Open to full-stack, AI, DevOps, and application security opportunities and collaborations.
 
 <br/>
 
