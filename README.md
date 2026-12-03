@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0d1b2a&height=200&section=header&text=Ziyodullokhan%20Kosimkhujaev&fontSize=38&fontColor=ffffff&desc=Full%20Stack%20%2F%20DevOps%20%2F%20AI%20Engineer&descAlignY=65&descSize=20&animation=fadeIn" width="100%" alt="Profile header" /> 
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;AI+%2F+ML+Engineer;Building+Navano+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;AI+%2FEngineer;Building+Navano+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
