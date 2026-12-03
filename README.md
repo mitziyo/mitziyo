@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0d1b2a&height=200&section=header&text=Ziyodullokhan%20Kosimkhujaev&fontSize=38&fontColor=ffffff&desc=Full-Stack%2C%20DevOps%20%26%20AI%20Engineer&descAlignY=65&descSize=20&animation=fadeIn" width="100%" alt="Ziyodullokhan Kosimkhujaev — Full-Stack, DevOps & AI Engineer" />
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f6feb,50:16213e,100:0d1117&amp;height=220&amp;section=header&amp;text=Ziyodullokhan%20Kosimkhujaev&amp;fontSize=38&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Full-Stack%2C%20DevOps%20%26%20AI%20Engineer&amp;descAlignY=58&amp;descSize=19&amp;animation=fadeIn"
+    width="100%"
+    alt="Ziyodullokhan Kosimkhujaev profile header"
+  />
+</div>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;AI+%2F+ML+Engineer;Building+Navano+%F0%9F%9A%80" alt="Typing SVG" />
